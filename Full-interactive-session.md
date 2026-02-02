@@ -1,4 +1,4 @@
-# ========== PROGRAM STARTS ==========
+# ======= PROGRAM STARTS =======
 --- MENU ---
 1. Add new shape
 2. List all shapes
